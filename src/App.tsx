@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import Navbar from './componentes/landing/Navbar'
+import Detalles from './componentes/landing/Detalles'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,23 +20,6 @@ function App() {
   return (
     <>
       <Navbar />
-
-
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
-    <div>a</div>
       <section className='w-full flex items-center justify-center'>
         <button className="boton-cta">
           cLICKEAME
@@ -60,6 +44,8 @@ function App() {
           Count is {count}
         </button>
       </section>
+
+      <Detalles />
 
       <div className="ticks"></div>
 
